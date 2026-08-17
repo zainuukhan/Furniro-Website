@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.shop-page {
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffffff;
+}
+
+/* Banner Header */
+.shop-header {
+  height: 200px;
+  background-color: #fdfbf8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.shop-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 8px;
+}
+
+.shop-breadcrumb {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #000000;
+}
+
+.shop-breadcrumb span {
+  color: #898989;
+}
+
+/* Products Layout */
+.shop-products-section {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 40px 20px 80px 20px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+
+/* Responsive Rules */
+@media (max-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  
+  .shop-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.footer-container {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 48px 100px 30px 100px;
+  border-top: 1px solid #e0e0e0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Brand Section */
+.brand-col {
+  max-width: 280px;
+}
+
+.footer-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 40px;
+}
+
+.footer-address {
+  font-style: normal;
+  font-size: 0.95rem;
+  color: #9f9f9f;
+  line-height: 1.6;
+}
+
+/* Section Headings */
+.footer-heading {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #9f9f9f;
+  margin-bottom: 40px;
+}
+
+/* Navigation Lists */
+.footer-nav {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.footer-nav a {
+  text-decoration: none;
+  color: #000000;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.footer-nav a:hover {
+  color: #b28832;
+}
+
+/* Newsletter Section */
+.newsletter-col {
+  flex: 1;
+  max-width: 420px;
+}
+
+.newsletter-form {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.newsletter-input {
+  border: none;
+  border-bottom: 1px solid #000000;
+  padding: 4px 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  color: #000000;
+  outline: none;
+  width: 100%;
+  max-width: 220px;
+}
+
+.newsletter-input::placeholder {
+  color: #9f9f9f;
+}
+
+.subscribe-btn {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #000000;
+  padding: 4px 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #000000;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: opacity 0.2s ease;
+}
+
+.subscribe-btn:hover {
+  opacity: 0.7;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+  max-width: 1240px;
+  margin: 48px auto 0 auto;
+  padding-top: 36px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.footer-bottom p {
+  font-size: 0.95rem;
+  color: #000000;
+}
+
+/* Responsive Breakpoints */
+
+@media (max-width: 1024px) {
+  .footer-container {
+    padding: 48px 40px 30px 40px;
+  }
+
+  .footer-content {
+    flex-wrap: wrap;
+    gap: 32px;
+  }
+
+  .brand-col {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .footer-logo,
+  .footer-heading {
+    margin-bottom: 24px;
+  }
+
+  .footer-nav {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    padding: 36px 20px 24px 20px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 36px;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    width: 100%;
+  }
+
+  .newsletter-input {
+    max-width: 100%;
+  }
+}

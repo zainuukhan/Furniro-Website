@@ -1,0 +1,245 @@
+/* =========================================
+   BROWSE RANGE SECTION
+========================================= */
+
+.browse-range {
+  width: 100%;
+
+  background: #ffffff;
+
+  padding-top: 34px;
+  padding-bottom: 55px;
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.browse-range-container {
+  width: 100%;
+  max-width: 794px;
+
+  margin: 0 auto;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.browse-range-header {
+  width: 100%;
+
+  text-align: center;
+
+  margin-bottom: 40px;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.browse-range-title {
+  margin: 0 0 4px;
+
+  color: #333333;
+
+  font-size: 24px;
+  font-weight: 700;
+
+  line-height: 1.3;
+
+  letter-spacing: -0.4px;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.browse-range-description {
+  margin: 0;
+
+  color: #777777;
+
+  font-size: 14px;
+  font-weight: 400;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================
+   CATEGORY GRID
+========================================= */
+
+.browse-range-grid {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 13px;
+}
+
+
+/* =========================================
+   CATEGORY CARD
+========================================= */
+
+.range-card {
+  display: block;
+
+  color: inherit;
+
+  text-decoration: none;
+
+  text-align: center;
+}
+
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.range-image-wrapper {
+  width: 100%;
+
+  height: 326px;
+
+  overflow: hidden;
+
+  border-radius: 5px;
+}
+
+.range-image {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  transition: transform 0.4s ease;
+}
+
+
+/* =========================================
+   IMAGE HOVER
+========================================= */
+
+.range-card:hover .range-image {
+  transform: scale(1.03);
+}
+
+
+/* =========================================
+   CATEGORY TITLE
+========================================= */
+
+.range-card-title {
+  margin: 19px 0 0;
+
+  color: #333333;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  line-height: 1.2;
+
+  text-align: center;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .browse-range {
+    padding: 32px 24px 50px;
+  }
+
+  .browse-range-container {
+    max-width: 100%;
+  }
+
+  .browse-range-header {
+    margin-bottom: 32px;
+  }
+
+  .browse-range-title {
+    font-size: 23px;
+  }
+
+  .browse-range-description {
+    font-size: 13px;
+  }
+
+  .range-image-wrapper {
+    height: 300px;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+  .browse-range {
+    padding: 35px 18px 45px;
+  }
+
+  .browse-range-header {
+    margin-bottom: 28px;
+  }
+
+  .browse-range-title {
+    font-size: 21px;
+  }
+
+  .browse-range-description {
+    font-size: 12px;
+
+    padding: 0 10px;
+  }
+
+  .browse-range-grid {
+    grid-template-columns: 1fr;
+
+    gap: 30px;
+  }
+
+  .range-image-wrapper {
+    height: 380px;
+  }
+
+  .range-card-title {
+    margin-top: 14px;
+
+    font-size: 16px;
+  }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+  .browse-range {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .range-image-wrapper {
+    height: 330px;
+  }
+}

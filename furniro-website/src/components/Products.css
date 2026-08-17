@@ -1,0 +1,472 @@
+/* =========================================
+   PRODUCTS SECTION
+========================================= */
+
+.products-section {
+  width: 100%;
+
+  background: #ffffff;
+
+  padding: 0 0 40px;
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.products-container {
+  width: 100%;
+  max-width: 830px;
+
+  margin: 0 auto;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.products-title {
+  margin: 0 0 21px;
+
+  text-align: center;
+
+  color: #333333;
+
+  font-size: 27px;
+  font-weight: 700;
+
+  line-height: 1.3;
+
+  letter-spacing: -0.7px;
+}
+
+
+/* =========================================
+   PRODUCTS GRID
+========================================= */
+
+.products-grid {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  column-gap: 20px;
+  row-gap: 21px;
+}
+
+
+/* =========================================
+   PRODUCT CARD
+========================================= */
+
+.product-card {
+  width: 100%;
+
+  background: #f4f5f7;
+
+  overflow: hidden;
+
+  position: relative;
+}
+
+
+/* =========================================
+   IMAGE CONTAINER
+========================================= */
+
+.product-image-container {
+  width: 100%;
+  height: 198px;
+
+  position: relative;
+
+  overflow: hidden;
+
+  background: #f4f5f7;
+}
+
+
+/* =========================================
+   PRODUCT IMAGE
+========================================= */
+
+.product-image {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  transition: transform 0.4s ease;
+}
+
+
+/* Slight image zoom */
+
+.product-card:hover .product-image {
+  transform: scale(1.03);
+}
+
+
+/* =========================================
+   BADGES
+========================================= */
+
+.product-badge {
+  position: absolute;
+
+  top: 15px;
+  right: 15px;
+
+  width: 32px;
+  height: 32px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #ffffff;
+
+  font-size: 9px;
+  font-weight: 500;
+
+  z-index: 3;
+}
+
+
+/* Discount */
+
+.product-discount {
+  background: #e97171;
+}
+
+
+/* New */
+
+.product-new {
+  background: #2ec5b6;
+}
+
+
+/* =========================================
+   PRODUCT INFORMATION
+========================================= */
+
+.product-info {
+  min-height: 96px;
+
+  padding: 12px 11px 13px;
+
+  background: #f4f5f7;
+}
+
+
+/* =========================================
+   PRODUCT NAME
+========================================= */
+
+.product-name {
+  margin: 0 0 3px;
+
+  color: #3a3a3a;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  line-height: 1.3;
+}
+
+
+/* =========================================
+   PRODUCT CATEGORY
+========================================= */
+
+.product-category {
+  margin: 0 0 6px;
+
+  color: #898989;
+
+  font-size: 11px;
+  font-weight: 400;
+
+  line-height: 1.3;
+}
+
+
+/* =========================================
+   PRICES
+========================================= */
+
+.product-prices {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  white-space: nowrap;
+}
+
+
+/* Current price */
+
+.product-price {
+  color: #3a3a3a;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  line-height: 1.3;
+}
+
+
+/* Old price */
+
+.product-old-price {
+  color: #b0b0b0;
+
+  font-size: 10px;
+  font-weight: 400;
+
+  line-height: 1.3;
+
+  text-decoration: line-through;
+}
+
+
+/* =========================================
+   HOVER OVERLAY
+========================================= */
+
+.product-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background: rgba(58, 58, 58, 0.72);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  opacity: 0;
+
+  transition: opacity 0.25s ease;
+
+  z-index: 2;
+}
+
+
+/* Show overlay */
+
+.product-card:hover .product-overlay {
+  opacity: 1;
+}
+
+
+/* =========================================
+   ADD TO CART
+========================================= */
+
+.add-cart-button {
+  width: 133px;
+  height: 31px;
+
+  background: #ffffff;
+
+  border: none;
+
+  color: #b88b2c;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.add-cart-button:hover {
+  background: #b88b2c;
+
+  color: #ffffff;
+}
+
+
+/* =========================================
+   PRODUCT ACTIONS
+========================================= */
+
+.product-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  margin-top: 16px;
+}
+
+
+.product-actions button {
+  padding: 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 3px;
+
+  background: transparent;
+
+  border: none;
+
+  color: #ffffff;
+
+  font-size: 9px;
+  font-weight: 500;
+
+  cursor: pointer;
+}
+
+
+.product-actions button:hover {
+  color: #f0c45c;
+}
+
+
+/* =========================================
+   SHOW MORE
+========================================= */
+
+.products-show-more {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 20px;
+}
+
+
+.show-more-button {
+  width: 161px;
+  height: 33px;
+
+  background: #ffffff;
+
+  border: 1px solid #c8a052;
+
+  color: #b88b2c;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+
+.show-more-button:hover {
+  background: #b88b2c;
+
+  color: #ffffff;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .products-section {
+    padding: 0 24px 40px;
+  }
+
+  .products-container {
+    max-width: 100%;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+
+    column-gap: 18px;
+    row-gap: 18px;
+  }
+
+  .product-image-container {
+    height: 300px;
+  }
+
+  .products-title {
+    font-size: 25px;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .products-section {
+    padding: 0 16px 35px;
+  }
+
+  .products-title {
+    margin-bottom: 20px;
+
+    font-size: 23px;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+
+    gap: 18px;
+  }
+
+  .product-image-container {
+    height: 340px;
+  }
+
+  .product-info {
+    min-height: 90px;
+
+    padding: 12px 14px;
+  }
+
+  .product-name {
+    font-size: 17px;
+  }
+
+  .product-category {
+    font-size: 12px;
+  }
+
+  .product-price {
+    font-size: 14px;
+  }
+
+  .product-old-price {
+    font-size: 11px;
+  }
+
+  /*
+    Keep hover overlay available on touch devices.
+    It can be activated later with a click state.
+  */
+
+  .product-overlay {
+    opacity: 0;
+  }
+}
