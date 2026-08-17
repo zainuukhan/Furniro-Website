@@ -5,25 +5,21 @@
 .navbar {
   width: 100%;
   height: 64px;
-
   background: #ffffff;
   border-bottom: 1px solid #eeeeee;
-
-  position: relative;
+  position: sticky;
+  top: 0;
   z-index: 1000;
 }
 
 .navbar-container {
   width: 100%;
   height: 100%;
-
   padding: 0 34px;
-
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
-
 
 /* =========================================
    LOGO
@@ -32,26 +28,19 @@
 .logo {
   display: flex;
   align-items: center;
-
   gap: 7px;
-
   text-decoration: none;
   color: #111111;
-
   flex-shrink: 0;
 }
 
 .logo-text {
   font-size: 24px;
   font-weight: 700;
-
   line-height: 1;
-
   letter-spacing: -0.8px;
-
   color: #111111;
 }
-
 
 /* =========================================
    LOGO ICON
@@ -59,56 +48,38 @@
 
 .logo-mark {
   position: relative;
-
   width: 31px;
   height: 25px;
-
   flex-shrink: 0;
 }
 
 .logo-line {
   position: absolute;
-
   display: block;
-
   border: 2px solid #b88b2c;
-
   transform: skewX(-27deg);
 }
-
-
-/* Left shape */
 
 .logo-line-1 {
   width: 10px;
   height: 18px;
-
   left: 2px;
   top: 5px;
 }
 
-
-/* Middle shape */
-
 .logo-line-2 {
   width: 10px;
   height: 22px;
-
   left: 11px;
   top: 1px;
 }
 
-
-/* Right shape */
-
 .logo-line-3 {
   width: 10px;
   height: 18px;
-
   left: 20px;
   top: 5px;
 }
-
 
 /* =========================================
    NAVIGATION
@@ -116,39 +87,29 @@
 
 .nav-links {
   position: absolute;
-
   left: 50%;
   transform: translateX(-50%);
-
   display: flex;
   align-items: center;
-
   gap: 51px;
-
   height: 100%;
 }
 
 .nav-links a {
   position: relative;
-
   color: #222222;
-
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 500;
-
   line-height: 1;
-
   text-decoration: none;
-
   white-space: nowrap;
-
   transition: color 0.2s ease;
 }
 
-.nav-links a:hover {
+.nav-links a:hover,
+.nav-links a.active {
   color: #b88b2c;
 }
-
 
 /* =========================================
    RIGHT SIDE ICONS
@@ -157,48 +118,338 @@
 .nav-actions {
   display: flex;
   align-items: center;
-
   gap: 22px;
-
   flex-shrink: 0;
 }
 
 .nav-actions button {
   width: 22px;
   height: 22px;
-
   padding: 0;
   margin: 0;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
   background: transparent;
   border: none;
-
   color: #202020;
-
   cursor: pointer;
-
-  transition:
-    color 0.2s ease,
-    transform 0.2s ease;
+  position: relative;
+  transition: color 0.2s ease, transform 0.2s ease;
 }
 
 .nav-actions button:hover {
   color: #b88b2c;
-
   transform: translateY(-1px);
 }
 
+/* Badge overlay */
+.badge-button {
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: -5px;
+  right: -7px;
+  background-color: #b88b2c;
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 700;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =========================================
+   POPOVERS & MODALS
+========================================= */
+
+.popover-panel {
+  position: fixed;
+  top: 64px;
+  background: #ffffff;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  border-radius: 8px;
+  padding: 20px;
+  z-index: 1100;
+}
+
+/* Account Panel */
+.account-panel {
+  right: 34px;
+  width: 260px;
+}
+
+.popover-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.popover-header h4 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.popover-header button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #777;
+}
+
+.popover-body p {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.primary-btn {
+  width: 100%;
+  background-color: #b88b2c;
+  color: #ffffff;
+  border: none;
+  padding: 9px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.account-links {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0 0;
+}
+
+.account-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 12px;
+  display: block;
+  padding: 6px 0;
+}
+
+.account-links a:hover {
+  color: #b88b2c;
+}
+
+/* Search Panel */
+.search-panel {
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 580px;
+  padding: 12px 18px;
+}
+
+.search-bar-inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-icon-inside {
+  color: #888;
+}
+
+.search-bar-inner input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-bar-inner button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #777;
+}
+
+/* =========================================
+   SIDE DRAWERS (Cart & Wishlist)
+========================================= */
+
+.side-drawer {
+  position: fixed;
+  top: 0;
+  right: -380px;
+  width: 360px;
+  height: 100vh;
+  background-color: #ffffff;
+  box-shadow: -4px 0 25px rgba(0, 0, 0, 0.1);
+  z-index: 1200;
+  transition: right 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.side-drawer.open {
+  right: 0;
+}
+
+.drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eeeeee;
+  padding-bottom: 16px;
+}
+
+.drawer-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.drawer-header button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #777;
+}
+
+.drawer-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.empty-drawer {
+  align-items: center;
+  justify-content: center;
+  color: #888;
+  font-size: 13px;
+}
+
+.drawer-btn {
+  background-color: #b88b2c;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Cart Items */
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cart-item img {
+  width: 65px;
+  height: 65px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.cart-item-details {
+  flex: 1;
+}
+
+.cart-item-details h5 {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+}
+
+.cart-item-details p {
+  font-size: 12px;
+  margin: 0;
+  color: #555;
+}
+
+.highlight-price {
+  color: #b88b2c;
+  font-weight: 600;
+}
+
+.remove-btn {
+  background: none;
+  border: none;
+  color: #999;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.remove-btn:hover {
+  color: #e53935;
+}
+
+/* Drawer Footer */
+.drawer-footer {
+  border-top: 1px solid #eeeeee;
+  padding-top: 18px;
+}
+
+.subtotal-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.total-price {
+  color: #b88b2c;
+}
+
+.drawer-actions-btns {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-outline,
+.btn-solid {
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+  padding: 9px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.btn-outline {
+  border: 1px solid #111111;
+  color: #111111;
+}
+
+.btn-solid {
+  background-color: #b88b2c;
+  color: #ffffff;
+}
+
+/* Drawer Backdrop Overlay */
+.drawer-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.35);
+  z-index: 1150;
+}
 
 /* =========================================
    TABLET
 ========================================= */
 
 @media (max-width: 900px) {
-
   .navbar-container {
     padding: 0 24px;
   }
@@ -210,15 +461,17 @@
   .nav-actions {
     gap: 16px;
   }
-}
 
+  .account-panel {
+    right: 24px;
+  }
+}
 
 /* =========================================
    MOBILE
 ========================================= */
 
 @media (max-width: 700px) {
-
   .navbar {
     height: 62px;
   }
@@ -246,5 +499,15 @@
 
   .nav-actions button:first-child {
     display: none;
+  }
+
+  .side-drawer {
+    width: 100%;
+    right: -100%;
+  }
+
+  .account-panel {
+    right: 18px;
+    width: 230px;
   }
 }
